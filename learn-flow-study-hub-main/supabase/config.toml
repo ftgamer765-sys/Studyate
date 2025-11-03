@@ -1,0 +1,7 @@
+project_id = "muesvkuswouruamkzyis"
+
+[functions.ai-tutor-chat]
+verify_jwt = false
+
+[functions.summarize-text]
+verify_jwt = false
